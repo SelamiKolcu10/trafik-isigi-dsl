@@ -1,0 +1,19 @@
+// 3 yollu kavşak, yoğunluğa göre değişen yeşil süresi
+INTERSECTION main {
+  ROAD NORTH RATE 12;
+  ROAD SOUTH RATE 8;
+  ROAD EAST  RATE 10;
+
+  REPEAT 3 {
+    IF QUEUE NORTH > 10 OR QUEUE SOUTH > 10 {
+      PHASE NORTH, SOUTH GREEN 30;
+    } ELSE {
+      PHASE NORTH, SOUTH GREEN 15;
+    }
+    PHASE NORTH, SOUTH YELLOW 3;
+    ALL RED 2;
+    PHASE EAST GREEN 20;
+    PHASE EAST YELLOW 3;
+    ALL RED 2;
+  }
+}

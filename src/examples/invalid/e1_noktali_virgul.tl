@@ -1,0 +1,9 @@
+// e1: 6. satırda ';' eksik
+INTERSECTION main {
+  ROAD NORTH;
+  ROAD EAST;
+
+  PHASE NORTH GREEN 30
+  PHASE NORTH YELLOW 3;
+  ALL RED 2;
+}
