@@ -13,8 +13,8 @@ Arayüz her aşamayı adım adım oynatır: Scanner → Parser (trace, ACTION/GO
 ## Kurulum ve çalıştırma
 
 ```bash
-git clone <repo-adresi> trafik-dsl
-cd trafik-dsl
+git clone https://github.com/SelamiKolcu10/trafik-isigi-dsl.git
+cd trafik-isigi-dsl
 npm install          # bağımlılıkları kurar (bir kez)
 npm run dev          # arayüz → http://localhost:5173 (tarayıcıda açın)
 ```

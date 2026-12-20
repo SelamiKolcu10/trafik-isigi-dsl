@@ -8,7 +8,7 @@
 - [x] 7. Rapor (`docs/rapor/RAPOR.md`), bölümler kişi etiketli
 - [x] 8. Doğrulama: test, typecheck, build
 
-> Durum (2026-12-20): tamamlandı — 139 test, typecheck, build temiz. Deponun ilk commit'i boş klasöre `git clone` ile alındı: `npm install → test → build → dev` ve başsız Chrome denetimleri (Dosya aç + kendi `.tl`, e1–e8 simülasyona geçmiyor, dışa aktarma) o klonda geçti. e8 artık anlamsal analizde yakalanıyor (güvensiz geçiş + 24 sa sınırı, soyut yürütme); rastgele 800 programla sağlamlık testi var.
+> Durum (2026-12-20): tamamlandı — 139 test, typecheck, build temiz. Depo GitHub'a (özel: SelamiKolcu10/trafik-isigi-dsl) gönderildi ve oradan boş klasöre `git clone` ile alındı: `npm install → test → build → dev` ve başsız Chrome denetimleri (Dosya aç + kendi `.tl`, e1–e8 simülasyona geçmiyor, dışa aktarma) o klonda geçti. e8 artık anlamsal analizde yakalanıyor (güvensiz geçiş + 24 sa sınırı, soyut yürütme); rastgele 800 programla sağlamlık testi var.
 
 # Plan — Milestone H: Teslim hazırlığı
 

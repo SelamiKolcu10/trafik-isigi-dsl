@@ -684,14 +684,14 @@ Her hatalı programın arayüzdeki görüntüsü (kırmızı aşama başlığı,
 **Gereksinimler:** Node.js 22.12 veya üstü (npm ile birlikte gelir) ve güncel bir tarayıcı. Başka bir kurulum gerekmez.
 
 ```bash
-git clone <repo-adresi> trafik-dsl
-cd trafik-dsl
+git clone https://github.com/SelamiKolcu10/trafik-isigi-dsl.git
+cd trafik-isigi-dsl
 npm install          # bağımlılıklar (bir kez)
 npm run dev          # arayüz → http://localhost:5173
 npm test             # 139 otomatik test
 ```
 
-Bu adımları teslimden önce sıfırdan denedik: depo Windows'ta boş bir klasöre `git clone` ile klonlandı (satır sonları CRLF'ye çevrilmiş haliyle). `npm install`, `npm test` (139 test), `npm run build` ve `npm run dev` sorunsuz çalıştı. Sayfa başsız Chrome'da konsol hatası vermeden açıldı ve aşağıdaki denetimlerin hepsi o klon üzerinde yapıldı.
+Bu adımları teslimden önce sıfırdan denedik: depo GitHub'dan (yukarıdaki adres) Windows'ta boş bir klasöre `git clone` ile klonlandı (satır sonları CRLF'ye çevrilmiş haliyle). `npm install`, `npm test` (139 test), `npm run build` ve `npm run dev` sorunsuz çalıştı. Sayfa başsız Chrome'da konsol hatası vermeden açıldı ve aşağıdaki denetimlerin hepsi o klon üzerinde yapıldı.
 
 **Arayüz:** Üstte derlemenin dört aşaması tıklanabilir başlıklar olarak durur: *1 Sözcük analizi → 2 Sözdizimi analizi → 3 Anlamsal analiz → 4 Çalıştırma*. Her aşama sayfasında solda kaynak kod, sağda o aşamanın çıktısı vardır. Sözdizimi sayfasının alt sekmeleri teori sırasını izler: Gramer › LR(1) otomatı › Tablo › İz › Ağaç. Adım çubuğu (`⏮ ◀ ▶ ▶ ⏭`, hız) açık aşamayı adım adım oynatır. "Neden böyle?" çekmecesi o anki adımı Türkçe açıklar.
 
