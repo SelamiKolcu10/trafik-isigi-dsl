@@ -19,6 +19,8 @@ npm install          # bağımlılıkları kurar (bir kez)
 npm run dev          # arayüz → http://localhost:5173 (tarayıcıda açın)
 ```
 
+5173 portu doluysa Vite kendiliğinden sıradaki portu (5174, …) kullanır. Terminalde yazan `Local:` adresini açın.
+
 Diğer komutlar:
 
 ```bash
